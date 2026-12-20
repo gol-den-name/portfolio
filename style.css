@@ -312,3 +312,60 @@ body:not(.dark-mode) .hero-section .btn-outline-light:hover {
   color: #ffffff !important;
   border-color: #0f172a !important;
 }
+
+/* =========================================
+   TRANSITIVE SECTION BACKGROUND IMAGES
+   =========================================
+   Subtle dark/light overlays keep text crisp and readable.
+*/
+#home, #about, #academics, #projects, #skills, #certificates, #contact {
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+/* Dark Mode Section Backgrounds */
+body.dark-mode #home {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.85)), url("images/transitive bg/hero-dark.jpeg") !important;
+}
+body.dark-mode #about {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.82), rgba(15, 23, 42, 0.88)), url("images/transitive bg/about-dark.jpeg") !important;
+}
+body.dark-mode #academics {
+  background-image: linear-gradient(rgba(30, 41, 59, 0.84), rgba(30, 41, 59, 0.90)), url("images/transitive bg/academics-dark.jpeg") !important;
+}
+body.dark-mode #projects {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.84), rgba(15, 23, 42, 0.90)), url("images/transitive bg/projects-dark.jpeg") !important;
+}
+body.dark-mode #skills {
+  background-image: linear-gradient(rgba(30, 41, 59, 0.84), rgba(30, 41, 59, 0.90)), url("images/transitive bg/skills-dark.jpeg") !important;
+}
+body.dark-mode #certificates {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.86), rgba(15, 23, 42, 0.92)), url("images/transitive bg/certificates-dark.jpeg") !important;
+}
+body.dark-mode #contact {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.84), rgba(15, 23, 42, 0.92)), url("images/transitive bg/contact-dark.jpeg") !important;
+}
+
+/* Light Mode Section Backgrounds */
+body:not(.dark-mode) #home {
+  background-image: linear-gradient(rgba(248, 250, 252, 0.78), rgba(248, 250, 252, 0.88)), url("images/transitive bg/hero-light.jpeg") !important;
+}
+body:not(.dark-mode) #about {
+  background-image: linear-gradient(rgba(248, 250, 252, 0.84), rgba(248, 250, 252, 0.90)), url("images/transitive bg/about-light.jpeg") !important;
+}
+body:not(.dark-mode) #academics {
+  background-image: linear-gradient(rgba(241, 245, 249, 0.86), rgba(241, 245, 249, 0.92)), url("images/transitive bg/academics-light.jpeg") !important;
+}
+body:not(.dark-mode) #projects {
+  background-image: linear-gradient(rgba(248, 250, 252, 0.86), rgba(248, 250, 252, 0.92)), url("images/transitive bg/project-light.jpeg") !important;
+}
+body:not(.dark-mode) #skills {
+  background-image: linear-gradient(rgba(241, 245, 249, 0.86), rgba(241, 245, 249, 0.92)), url("images/transitive bg/skills-light.jpeg") !important;
+}
+body:not(.dark-mode) #certificates {
+  background-image: linear-gradient(rgba(248, 250, 252, 0.88), rgba(248, 250, 252, 0.94)), url("images/transitive bg/certificates-light.jpeg") !important;
+}
+body:not(.dark-mode) #contact {
+  background-image: linear-gradient(rgba(241, 245, 249, 0.86), rgba(241, 245, 249, 0.94)), url("images/transitive bg/contact-light.jpeg") !important;
+}
