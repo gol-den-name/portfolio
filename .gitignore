@@ -1,0 +1,21 @@
+# Local tutor / content index
+CODEBASE_TUTOR.md
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Temp / Drafts / Logs
+*.log
+*.tmp
+*.bak
+3.html

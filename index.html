@@ -9,10 +9,12 @@
     <title>Rochan Patwardhan | Portfolio</title>
 
     <!-- [EXTERNAL DEPENDENCY] Bootstrap 5.3.3 Core compiled styles wrapper handling columns, grids, and components -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
 
     <!-- [EXTERNAL DEPENDENCY] FontAwesome CDN serving clean vector icons for technical tags and contact blocks -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"
+        integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" />
 
     <!-- [LOCAL PATH] Custom stylesheet for colors, transitions, and layout tweaks. Absolute path is relative to help GitHub Pages resolve it -->
     <link href="style.css" rel="stylesheet" />
@@ -283,6 +285,7 @@
                                     MongoDB, ES6 JS</span></div>
                             <!-- target="_blank": Opens the user's explicit open-source link in a fresh, parallel browser tab structure safely -->
                             <a href="https://github.com/gol-den-name/bookstore-python" target="_blank"
+                                rel="noopener noreferrer"
                                 class="btn btn-sm btn-accent text-dark fw-bold w-100 mt-auto">View Source Code</a>
                         </div>
                     </div>
@@ -416,12 +419,20 @@
 -->
     <section id="certificates" class="container py-6">
         <h2 class="section-title text-center mb-2">Technical Certifications & Achievements</h2>
-        <p class="text-muted text-center mb-5 fs-6">Verified continuous engineering validation matrices compiled across
+        <p class="text-muted text-center mb-4 fs-6">Verified continuous engineering validation matrices compiled across
             multiple platforms</p>
+        <div class="d-flex justify-content-center flex-wrap gap-2 mb-4" id="cert-filters">
+            <button type="button" class="btn btn-sm btn-outline-primary active" data-filter="all">All</button>
+            <button type="button" class="btn btn-sm btn-outline-primary" data-filter="backend">Backend &amp;
+                Data</button>
+            <button type="button" class="btn btn-sm btn-outline-primary" data-filter="frontend">Frontend &amp;
+                UI</button>
+            <button type="button" class="btn btn-sm btn-outline-primary" data-filter="assessments">Assessments</button>
+        </div>
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
 
             <!-- HIGHLIGHT FEATURE BLOCK: TCS NQT Assessment -->
-            <div class="col">
+            <div class="col" data-category="assessments">
                 <div class="card h-100 cert-card shadow-sm border-primary">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/tcs_nqt_cet.png" class="card-img-top" alt="TCS NQT Scorecard"
@@ -430,14 +441,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1 text-primary">TCS National Qualifier Test (NQT)</h6>
                         <p class="text-muted small mb-3">Tata Consultancy Services &bull; Aug 2026</p>
-                        <a href="images/certs/tcs_nqt_cet.png" target="_blank"
+                        <a href="images/certs/tcs_nqt_cet.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Verification / Scorecard</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 1: Advanced Python -->
-            <div class="col">
+            <div class="col" data-category="backend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/Python.png" class="card-img-top" alt="Python Certificate" loading="lazy">
@@ -445,14 +456,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Advanced Python Engine Routing</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; Sept 2024</p>
-                        <a href="images/certs/Python.png" target="_blank"
+                        <a href="images/certs/Python.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 2: SQL Dataspaces -->
-            <div class="col">
+            <div class="col" data-category="backend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/SQL.png" class="card-img-top" alt="SQL Certificate" loading="lazy">
@@ -460,14 +471,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Relational Database Infrastructure (SQL)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; Jan 2025</p>
-                        <a href="images/certs/SQL.png" target="_blank"
+                        <a href="images/certs/SQL.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 3: freeCodeCamp JavaScript -->
-            <div class="col">
+            <div class="col" data-category="frontend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/javascript.png" class="card-img-top" alt="JavaScript Certificate"
@@ -476,14 +487,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">JavaScript Algorithms & ES6 Syntaxes</h6>
                         <p class="text-muted small mb-3">freeCodeCamp Verification &bull; June 2025</p>
-                        <a href="images/certs/javascript.png" target="_blank"
+                        <a href="images/certs/javascript.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 4: Node JS runtime engine -->
-            <div class="col">
+            <div class="col" data-category="backend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/nodeJs.png" class="card-img-top" alt="NodeJS Certificate" loading="lazy">
@@ -491,14 +502,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">NodeJS Backend Runtime Operations</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; Jan 2025</p>
-                        <a href="images/certs/nodeJs.png" target="_blank"
+                        <a href="images/certs/nodeJs.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 5: Semantic HTML5 elements -->
-            <div class="col">
+            <div class="col" data-category="frontend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/HTML.png" class="card-img-top" alt="HTML Certificate" loading="lazy">
@@ -506,14 +517,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Semantic Markup Engine (HTML5)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; Mar 2025</p>
-                        <a href="images/certs/HTML.png" target="_blank"
+                        <a href="images/certs/HTML.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 6: Stylesheets configuration structures (CSS3) -->
-            <div class="col">
+            <div class="col" data-category="frontend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/CSS.png" class="card-img-top" alt="CSS Certificate" loading="lazy">
@@ -521,14 +532,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Advanced Styling Architectures (CSS3)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; Mar 2025</p>
-                        <a href="images/certs/CSS.png" target="_blank"
+                        <a href="images/certs/CSS.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 7: Layout alignments (Flexbox modules) -->
-            <div class="col">
+            <div class="col" data-category="frontend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/Flexbox.png" class="card-img-top" alt="Flexbox Certificate"
@@ -537,14 +548,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Dynamic UI Formatting (CSS Flexbox)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; Apr 2025</p>
-                        <a href="images/certs/Flexbox.png" target="_blank"
+                        <a href="images/certs/Flexbox.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 8: Component grids scaffolding (Bootstrap framework) -->
-            <div class="col">
+            <div class="col" data-category="frontend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/bootstrap.png" class="card-img-top" alt="Bootstrap Certificate"
@@ -553,14 +564,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Fluid Grid Scaffolding (Bootstrap 5)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; Apr 2025</p>
-                        <a href="images/certs/bootstrap.png" target="_blank"
+                        <a href="images/certs/bootstrap.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 9: Legacy JS bindings manipulations (jQuery) -->
-            <div class="col">
+            <div class="col" data-category="frontend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/jQuery.png" class="card-img-top" alt="jQuery Certificate" loading="lazy">
@@ -568,14 +579,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">DOM Animation Scripts (jQuery Framework)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; June 2025</p>
-                        <a href="images/certs/jQuery.png" target="_blank"
+                        <a href="images/certs/jQuery.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 10: Microsoft Power BI matrices workspaces -->
-            <div class="col">
+            <div class="col" data-category="backend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/Power BI.png" class="card-img-top" alt="Power BI Certificate"
@@ -584,14 +595,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Business Intelligence Systems & Power BI</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; Nov 2024</p>
-                        <a href="images/certs/Power BI.png" target="_blank"
+                        <a href="images/certs/Power BI.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 11: Base programming frameworks paradigms (Python Core) -->
-            <div class="col">
+            <div class="col" data-category="backend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/basic coding in python.png" class="card-img-top"
@@ -600,14 +611,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Foundational Algorithmic Coding in Python</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime &bull; Apr 2025</p>
-                        <a href="images/certs/basic coding in python.png" target="_blank"
+                        <a href="images/certs/basic coding in python.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 12: MongoDB -->
-            <div class="col">
+            <div class="col" data-category="backend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/MongoDB.png" class="card-img-top" alt="MongoDB Certificate"
@@ -616,14 +627,14 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">NoSQL Document Databases (MongoDB)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime</p>
-                        <a href="images/certs/MongoDB.png" target="_blank"
+                        <a href="images/certs/MongoDB.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
             </div>
 
             <!-- CERTIFICATE BLOCK 13: Express.js -->
-            <div class="col">
+            <div class="col" data-category="backend">
                 <div class="card h-100 cert-card shadow-sm">
                     <div class="ratio ratio-16x9 image-box bg-dark">
                         <img src="images/certs/espressJs.png" class="card-img-top" alt="Express.js Certificate"
@@ -632,7 +643,7 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Backend Web Framework (Express.js)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime</p>
-                        <a href="images/certs/espressJs.png" target="_blank"
+                        <a href="images/certs/espressJs.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
@@ -648,7 +659,7 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Structured Systems Programming (C)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime</p>
-                        <a href="images/certs/cProgramming.png" target="_blank"
+                        <a href="images/certs/cProgramming.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
@@ -663,7 +674,7 @@
                     <div class="card-body d-flex flex-column">
                         <h6 class="fw-bold mb-1">Object-Oriented Programming (C++)</h6>
                         <p class="text-muted small mb-3">PrepInsta Prime</p>
-                        <a href="images/certs/CPP.png" target="_blank"
+                        <a href="images/certs/CPP.png" target="_blank" rel="noopener noreferrer"
                             class="btn btn-sm btn-outline-accent mt-auto w-100">View Live Verification Link</a>
                     </div>
                 </div>
@@ -683,7 +694,7 @@
                     <div class="d-flex justify-content-center gap-3">
                         <a id="linkedin-contact-btn" href="https://www.linkedin.com/in/rhp99/"
                             class="btn btn-outline-light">LinkedIn</a>
-                        <a href="https://github.com/gol-den-name" target="_blank"
+                        <a href="https://github.com/gol-den-name" target="_blank" rel="noopener noreferrer"
                             class="btn btn-outline-accent px-4 py-2 fw-semibold shadow-sm">
                             <i class="fab fa-github me-2"></i>GitHub Code Repos
                         </a>
@@ -694,8 +705,12 @@
     </section>
 
     <!-- [JAVASCRIPT ENGINE DEPENDENCIES IMPLEMENTATIONS STACK] -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"
+        integrity="sha384-NMn9+T8zIKnDUstqb5le7vdLNSyAgSU9DtEPT/b7ks9NJQpPk4Dc9b1tI8oyzimc"
+        crossorigin="anonymous"></script>
 
     <script>
         // --- TYPED.JS DRIVER COMPILER INSTANCE ---
@@ -757,9 +772,10 @@
                 .then(res => res.json())
                 .then(data => {
                     // If the server doesn't have it yet, default to 0 instead of throwing 'undefined'
-                    countBadge.innerText = data.count !== undefined ? data.count : 0;
+                    const parsed = Number(data.count);
+                    countBadge.textContent = Number.isFinite(parsed) ? parsed : 0;
                 })
-                .catch(() => countBadge.innerText = 0);
+                .catch(() => countBadge.textContent = 0);
 
             interestBtn.addEventListener("click", function () {
                 interestBtn.disabled = true;
@@ -767,9 +783,11 @@
                 fetch(incUrl)
                     .then(res => res.json())
                     .then(data => {
-                        const finalCount = data.count !== undefined ? data.count : 1;
-                        countBadge.innerText = finalCount;
-                        interestBtn.innerHTML = `<span>✅ Interest Logged!</span> <span class="badge bg-dark-base text-accent ms-1">${finalCount}</span>`;
+                        const parsed = Number(data.count);
+                        const finalCount = Number.isFinite(parsed) ? parsed : 1;
+                        const labelSpan = interestBtn.querySelector("span");
+                        if (labelSpan) labelSpan.textContent = "✅ Interest Logged!";
+                        countBadge.textContent = finalCount;
                     })
                     .catch(() => {
                         interestBtn.disabled = false;
@@ -793,6 +811,127 @@
                 }
             });
         });
+    </script>
+    <script>
+        document.querySelectorAll('#cert-filters [data-filter]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#cert-filters [data-filter]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.dataset.filter;
+                document.querySelectorAll('#certificates .row .col').forEach(col => {
+                    col.classList.toggle('d-none', filter !== 'all' && col.dataset.category !== filter);
+                });
+            });
+        });
+    </script>
+    <div class="modal fade" id="certModal" tabindex="-1" aria-labelledby="certModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h5 class="modal-title mb-0" id="certModalTitle"></h5>
+                        <small class="text-muted" id="certModalMeta"></small>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="certModalImg" src="" alt="" class="img-fluid rounded border">
+                </div>
+                <div class="modal-footer justify-content-between">
+                    <div class="d-flex gap-2">
+                        <button type="button" class="btn btn-sm btn-outline-secondary" id="certModalPrev">Prev</button>
+                        <button type="button" class="btn btn-sm btn-outline-secondary" id="certModalNext">Next</button>
+                    </div>
+                    <a id="certModalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Open
+                        Full / PDF</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        (() => {
+            const section = document.getElementById('certificates');
+            const modalEl = document.getElementById('certModal');
+            if (!section || !modalEl || !window.bootstrap) return;
+            const modal = new bootstrap.Modal(modalEl);
+            const titleEl = document.getElementById('certModalTitle');
+            const metaEl = document.getElementById('certModalMeta');
+            const imgEl = document.getElementById('certModalImg');
+            const linkEl = document.getElementById('certModalLink');
+            let cards = [], current = 0;
+
+            const showCard = (idx) => {
+                if (!cards.length) return;
+                current = (idx + cards.length) % cards.length;
+                const card = cards[current];
+                const img = card.querySelector('.card-img-top');
+                const link = card.querySelector('a');
+                titleEl.textContent = card.querySelector('h6')?.textContent.trim() || '';
+                metaEl.textContent = card.querySelector('p')?.textContent.trim() || '';
+                imgEl.src = img?.getAttribute('src') || '';
+                imgEl.alt = img?.getAttribute('alt') || '';
+                linkEl.href = link?.getAttribute('href') || '#';
+            };
+
+            section.addEventListener('click', (e) => {
+                const link = e.target.closest('.card a');
+                if (!link) return;
+                e.preventDefault();
+                cards = Array.from(section.querySelectorAll('.row .col:not(.d-none) .card'));
+                const idx = cards.indexOf(link.closest('.card'));
+                showCard(idx >= 0 ? idx : 0);
+                modal.show();
+            });
+
+            document.getElementById('certModalPrev').addEventListener('click', () => showCard(current - 1));
+            document.getElementById('certModalNext').addEventListener('click', () => showCard(current + 1));
+        })();
+    </script>
+    <div class="modal fade" id="jumpModal" tabindex="-1" aria-labelledby="jumpModalLabel" aria-hidden="true"
+        style="z-index: 1040;">
+        <div class="modal-dialog modal-sm modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header py-2">
+                    <h6 class="modal-title mb-0" id="jumpModalLabel">Quick Jump <small
+                            class="text-muted">(Ctrl/Cmd+K)</small></h6>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="list-group list-group-flush">
+                    <a href="#certificates" class="list-group-item list-group-item-action"
+                        data-bs-dismiss="modal">Certificates</a>
+                    <a href="#projects" class="list-group-item list-group-item-action"
+                        data-bs-dismiss="modal">Projects</a>
+                    <a href="resume.pdf" target="_blank" rel="noopener noreferrer"
+                        class="list-group-item list-group-item-action">Resume PDF</a>
+                    <button type="button" id="copyEmailBtn"
+                        class="list-group-item list-group-item-action d-flex justify-content-between align-items-center"
+                        data-email="contact@example.com">
+                        <span>Copy Email</span>
+                        <small id="copyEmailStatus" class="text-success d-none">Copied</small>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        (() => {
+            const modalEl = document.getElementById('jumpModal');
+            if (!modalEl || !window.bootstrap) return;
+            const modal = new bootstrap.Modal(modalEl);
+            document.addEventListener('keydown', (e) => {
+                if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+                    e.preventDefault();
+                    modal.toggle();
+                }
+            });
+            const copyBtn = document.getElementById('copyEmailBtn');
+            const status = document.getElementById('copyEmailStatus');
+            copyBtn?.addEventListener('click', () => {
+                navigator.clipboard?.writeText(copyBtn.dataset.email || '');
+                status?.classList.remove('d-none');
+                setTimeout(() => status?.classList.add('d-none'), 1500);
+            });
+        })();
     </script>
     <!-- [AI chatbot script code] -->
 
