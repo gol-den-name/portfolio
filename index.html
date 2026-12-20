@@ -901,14 +901,8 @@
                         data-bs-dismiss="modal">Certificates</a>
                     <a href="#projects" class="list-group-item list-group-item-action"
                         data-bs-dismiss="modal">Projects</a>
-                    <a href="resume.pdf" target="_blank" rel="noopener noreferrer"
-                        class="list-group-item list-group-item-action">Resume PDF</a>
-                    <button type="button" id="copyEmailBtn"
-                        class="list-group-item list-group-item-action d-flex justify-content-between align-items-center"
-                        data-email="contact@example.com">
-                        <span>Copy Email</span>
-                        <small id="copyEmailStatus" class="text-success d-none">Copied</small>
-                    </button>
+                    <a href="#contact" class="list-group-item list-group-item-action"
+                        data-bs-dismiss="modal">Contact</a>
                 </div>
             </div>
         </div>
@@ -923,13 +917,6 @@
                     e.preventDefault();
                     modal.toggle();
                 }
-            });
-            const copyBtn = document.getElementById('copyEmailBtn');
-            const status = document.getElementById('copyEmailStatus');
-            copyBtn?.addEventListener('click', () => {
-                navigator.clipboard?.writeText(copyBtn.dataset.email || '');
-                status?.classList.remove('d-none');
-                setTimeout(() => status?.classList.add('d-none'), 1500);
             });
         })();
     </script>
