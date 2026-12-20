@@ -11,14 +11,65 @@
   --color-accent-neon: #38bdf8;  /* Professional Sky Blue Accent */
   --border-color-dark: #334155;  /* Understated slate element borders */
   --transition-speed: 0.25s;     /* Standardized speed mapping variables for physics animations */
+
+  /* [MANUAL-EDIT: Fonts & Offsets] Swap Google Fonts <link> in <head> or adjust --nav-offset / --type-scale here */
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --type-scale: 1rem;
+  --nav-offset: 84px; /* Adjust if sticky navbar height changes */
 }
 
-/* Global Anchor Adjustments prevents browser transitions from skipping jarringly, 
-  and offsets heights cleanly against headers 
-*/
+/* [MANUAL-EDIT: Smooth Scroll] Respects reduced-motion users; adjust --nav-offset above if anchor jumps clip */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 75px; /* Matches exact vertical navbar footprints */
+  scroll-padding-top: var(--nav-offset);
+}
+
+section[id] {
+  scroll-margin-top: var(--nav-offset);
+}
+
+/* [MANUAL-EDIT: Uniform Type System] Adjust letter-spacing or font weights globally here */
+body {
+  font-family: var(--font-body);
+  font-size: var(--type-scale);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+h1, h2, h3, .section-title, .card-title {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+.cert-meta, .badge, code {
+  font-family: var(--font-mono);
+}
+
+/* [MANUAL-EDIT: Section Transition] Tweak height or gradient opacity; place <div class="section-divider" aria-hidden="true"></div> between sections */
+.section-divider {
+  position: relative;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  background-color: var(--bg-dark-base);
+}
+
+.section-divider::before {
+  content: "";
+  width: min(720px, 90%);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(148, 163, 184, 0.45), transparent);
+}
+
+body:not(.dark-mode) .section-divider {
+  background-color: #f8fafc;
 }
 
 /* Ensures layout wrapper surfaces inherit the correct background token explicitly 
@@ -313,59 +364,23 @@ body:not(.dark-mode) .hero-section .btn-outline-light:hover {
   border-color: #0f172a !important;
 }
 
-/* =========================================
-   TRANSITIVE SECTION BACKGROUND IMAGES
-   =========================================
-   Subtle dark/light overlays keep text crisp and readable.
-*/
-#home, #about, #academics, #projects, #skills, #certificates, #contact {
-  background-size: cover !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-}
-
-/* Dark Mode Section Backgrounds */
-body.dark-mode #home {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.85)), url("images/transitive bg/hero-dark.jpeg") !important;
-}
-body.dark-mode #about {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.82), rgba(15, 23, 42, 0.88)), url("images/transitive bg/about-dark.jpeg") !important;
-}
-body.dark-mode #academics {
-  background-image: linear-gradient(rgba(30, 41, 59, 0.84), rgba(30, 41, 59, 0.90)), url("images/transitive bg/academics-dark.jpeg") !important;
-}
-body.dark-mode #projects {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.84), rgba(15, 23, 42, 0.90)), url("images/transitive bg/projects-dark.jpeg") !important;
-}
-body.dark-mode #skills {
-  background-image: linear-gradient(rgba(30, 41, 59, 0.84), rgba(30, 41, 59, 0.90)), url("images/transitive bg/skills-dark.jpeg") !important;
-}
-body.dark-mode #certificates {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.86), rgba(15, 23, 42, 0.92)), url("images/transitive bg/certificates-dark.jpeg") !important;
-}
-body.dark-mode #contact {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.84), rgba(15, 23, 42, 0.92)), url("images/transitive bg/contact-dark.jpeg") !important;
-}
-
-/* Light Mode Section Backgrounds */
-body:not(.dark-mode) #home {
-  background-image: linear-gradient(rgba(248, 250, 252, 0.78), rgba(248, 250, 252, 0.88)), url("images/transitive bg/hero-light.jpeg") !important;
-}
-body:not(.dark-mode) #about {
-  background-image: linear-gradient(rgba(248, 250, 252, 0.84), rgba(248, 250, 252, 0.90)), url("images/transitive bg/about-light.jpeg") !important;
-}
-body:not(.dark-mode) #academics {
-  background-image: linear-gradient(rgba(241, 245, 249, 0.86), rgba(241, 245, 249, 0.92)), url("images/transitive bg/academics-light.jpeg") !important;
-}
-body:not(.dark-mode) #projects {
-  background-image: linear-gradient(rgba(248, 250, 252, 0.86), rgba(248, 250, 252, 0.92)), url("images/transitive bg/project-light.jpeg") !important;
-}
-body:not(.dark-mode) #skills {
-  background-image: linear-gradient(rgba(241, 245, 249, 0.86), rgba(241, 245, 249, 0.92)), url("images/transitive bg/skills-light.jpeg") !important;
-}
-body:not(.dark-mode) #certificates {
-  background-image: linear-gradient(rgba(248, 250, 252, 0.88), rgba(248, 250, 252, 0.94)), url("images/transitive bg/certificates-light.jpeg") !important;
-}
-body:not(.dark-mode) #contact {
-  background-image: linear-gradient(rgba(241, 245, 249, 0.86), rgba(241, 245, 249, 0.94)), url("images/transitive bg/contact-light.jpeg") !important;
+/* [MANUAL-EDIT: Strip BG Images] Removes all section background images and inline background images across light/dark modes */
+#home, #about, #academics, #projects, #skills, #certificates, #contact,
+body.dark-mode #home,
+body.dark-mode #about,
+body.dark-mode #academics,
+body.dark-mode #projects,
+body.dark-mode #skills,
+body.dark-mode #certificates,
+body.dark-mode #contact,
+body:not(.dark-mode) #home,
+body:not(.dark-mode) #about,
+body:not(.dark-mode) #academics,
+body:not(.dark-mode) #projects,
+body:not(.dark-mode) #skills,
+body:not(.dark-mode) #certificates,
+body:not(.dark-mode) #contact,
+section[style*="background-image"],
+[style*="background-image"]:not(#certificates img):not([class*="voiceflow"]) {
+  background-image: none !important;
 }
